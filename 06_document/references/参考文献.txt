@@ -1,0 +1,13 @@
+===== 参考文献 =====
+1. 协同过滤算法相关：
+   - 项亮. 推荐系统实践[M]. 人民邮电出版社, 2012.
+   - 周志华. 机器学习[M]. 清华大学出版社, 2016.（第15章 推荐系统）
+   - https://developers.douban.com/wiki/?title=movie_v2
+
+2. Python爬虫相关：
+   - 崔庆才. Python3网络爬虫开发实战[M]. 人民邮电出版社, 2020.
+   - https://www.crummy.com/software/BeautifulSoup/bs4/doc/
+
+3. MySQL数据库相关：
+   - MySQL 8.0官方文档：https://dev.mysql.com/doc/refman/8.0/zh/
+   - 数据库三范式：https://baike.baidu.com/item/数据库三大范式/10187601
